@@ -18,3 +18,6 @@ print(f"Days Worked: {days_worked}")
 print(f"Total Salary: Ksh{total_salary:.2f}")
 
 print("======================================")
+
+
+
