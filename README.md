@@ -27,6 +27,10 @@ A 90-day practical learning journey focused on developing professional AI engine
 2. Employee Salary Calculator
 3. Employee Salary and Bonus Eligibility System
 4. Student Grading System
+5. Multiplication Table Generator
+6. Sum of Numbers Calculator
+7. Password Attempt System
+8. Number Guessing Game
 
 ### AI Engineering Portfolio Projects
 
@@ -73,15 +77,49 @@ A 90-day practical learning journey focused on developing professional AI engine
 - Completed practical exercises and conceptual assessments.
 - Updated project files on GitHub.
 
-### Day 3 — Upcoming
+### Day 3 — Loops and Iteration
 
-**Focus: Loops and Iteration**
+**Status: Practical exercises completed.**
 
-- `for` loops
-- `while` loops
-- `range()`
-- `break` and `continue`
-- Practical programming exercises
+Topics covered:
+
+- `for` loops and `while` loops.
+- The `range()` function and iteration.
+- Loop counters and accumulators.
+- `break` and `continue` statements.
+- Boolean flags.
+- Loop conditions and termination.
+- Combining loops with conditional statements.
+- Debugging logical errors.
+
+**Practical projects completed:**
+
+1. Multiplication Table Generator.
+2. Sum of Numbers (1–100).
+3. Password Attempt System.
+4. Number Guessing Game.
+
+The Number Guessing Game was tested under three scenarios:
+
+- Correct guess on the first attempt.
+- Correct guess on the second attempt.
+- Five incorrect guesses resulting in game termination.
+
+Documented the learning process in `06-Learning-Journals/day03.md`.
+
+### Day 4 — Upcoming
+
+**Focus: Python Functions and Code Reusability**
+
+Topics to cover:
+
+- Defining functions.
+- Calling functions.
+- Parameters and arguments.
+- Return values.
+- Local and global scope.
+- Breaking programs into reusable components.
+- Practical function-based programming exercises.
 
 ## Development Philosophy
 
